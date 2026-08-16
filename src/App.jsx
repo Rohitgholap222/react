@@ -1,10 +1,11 @@
 
 import SideEffect from './practice/useEffect/SideEffect'  
+import PassPropsSideEffect from './practice/useEffect/PassPropsSideEffect'
 function App() {
   return(
     <>
     
-   <SideEffect />
+   <PassPropsSideEffect />
 
 
     {/* <UserComponent>
