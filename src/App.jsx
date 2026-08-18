@@ -1,12 +1,9 @@
-
-import SideEffect from './practice/useEffect/SideEffect'  
-import PassPropsSideEffect from './practice/useEffect/PassPropsSideEffect'
-import Cycle from './practice/lifeCycle/Cycle'
+import PassFunctionProps from './practice/props/PassFunctionProps'
 function App() {
   return(
     <>
     
-   <Cycle />
+   <PassFunctionProps />
 
 
     {/* <UserComponent>
