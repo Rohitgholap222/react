@@ -1,9 +1,10 @@
 import PassFunctionProps from './practice/props/PassFunctionProps'
+import NormalRef from './practice/useRef/NormalRef'
 function App() {
   return(
     <>
     
-   <PassFunctionProps />
+   <NormalRef />
 
 
     {/* <UserComponent>
