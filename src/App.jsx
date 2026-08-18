@@ -1,10 +1,9 @@
-import PassFunctionProps from './practice/props/PassFunctionProps'
-import NormalRef from './practice/useRef/NormalRef'
+import UseFormStatus from './hooks/use From status/UseFormStatus'
 function App() {
   return(
     <>
     
-   <NormalRef />
+   <UseFormStatus />
 
 
     {/* <UserComponent>
