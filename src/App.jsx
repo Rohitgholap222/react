@@ -1,9 +1,9 @@
-import UseFormStatus from './hooks/use From status/UseFormStatus'
+import Usetransition from './hooks/use transition/UseTransition'
 function App() {
   return(
     <>
     
-   <UseFormStatus />
+   <Usetransition />
 
 
     {/* <UserComponent>
