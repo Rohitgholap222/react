@@ -1,9 +1,10 @@
 import Usetransition from './hooks/use transition/UseTransition'
+import DerivedState from './practice/derivedState/DerivedState'
 function App() {
   return(
     <>
     
-   <Usetransition />
+   <DerivedState />
 
 
     {/* <UserComponent>
