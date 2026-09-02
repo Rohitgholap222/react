@@ -1,12 +1,9 @@
-import Usetransition from './hooks/use transition/UseTransition'
-import DerivedState from './practice/derivedState/DerivedState'
-import LiftingState from './practice/lifting state up/LiftingState'
-import UpdateArray from './practice/array/UpdateArray'
+import UseActionState from './hooks/useActionState/UseActionState'
 function App() {
   return(
     <>
-    
-   <UpdateArray />
+    <UseActionState />
+   
 
 
     {/* <UserComponent>
